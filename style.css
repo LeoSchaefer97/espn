@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    color: #111;
+}
+
+/* HEADER */
+.header {
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 30px;     /*   oben/unten    links/rechts    */
+}
+
+.logo-white {
+    color: white;
+}
+
+.logo-red {
+    color: red;
+}
+
+.logo-green {
+    color: green
+}
+
+.header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header nav a:hover {
+    color: red;
+}
+
+.header nav button {
+    background: red;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.header nav button:hover {
+    background: darkred;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ), url("espn.jpg") center/cover;
+    color: white;
+    padding: 80px 40px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    background: red;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: darkred;
+}
+
+/* MAIN LAYOUT */
+.main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    padding: 40px;
+}
+
+/* NEWS GRID */
+.news {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-left: 6px solid red;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card-big {
+    background: white;
+    padding: 25px;
+    grid-column: 1 / span 2; /* 👈 make it appear under second column */
+}
+
+.card-big img {
+    height: 500px;   /* Höhe anpassen */
+    width: auto;    /* Breite proportional */
+    max-width: 100%; /* für responsive */
+    display: block;  /* verhindert Lücken unter dem Bild */
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: white;
+    padding: 25px;
+}
+
+.sidebar h2 {
+    margin-bottom: 10px;
+    border-bottom: 2px solid red;
+}
+
+.score {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    color: red;
+}
+
+/* Tabelle */
+.league-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.league-table th,
+.league-table td {
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.league-table th {
+    border-bottom: 2px solid black; /* Trennt die Kopfzeile */
+    color: black;
+}
+
+.league-table tr:nth-child(even) {
+    background: white; /* leicht abwechselnd für Lesbarkeit */
+}
+
+
+/* FOOTER */
+.footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
